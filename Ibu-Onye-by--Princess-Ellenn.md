@@ -1,3 +1,3 @@
 ![Princess Ellenn](https://scontent-lhr3-1.xx.fbcdn.net/v/t1.0-0/s370x247/17457650_1277846332335481_4780364966529959698_n.jpg?oh=4bf4b29fa8786efcbdce6ce65149cb5b&oe=59501C3D) 
-[Princess Ellenn Music](http://www.naijapals.com/music/Ibu_Onye_Princess_Ellenn-60787) 
+[Download Princess Ellenn Music](http://www.naijapals.com/music/Ibu_Onye_Princess_Ellenn-60787) 
 Get ready to worship God like never before. This track youre about to hear is rated Holy Ghost Filled. It will catapult you from the physical to the supernatural where you worship at the throne of mercy. “Its a song for Gods own people to come and receive at the Throne of Grace, inspiration and impartation as we all glorify the most high God through it”. – Princess Ellenn. Get It Now 
